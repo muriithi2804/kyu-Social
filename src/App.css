@@ -1,0 +1,507 @@
+.Header{
+    background-color:rgba(5, 134, 20, 0.861);
+    display:flex;
+    align-items:center;
+    margin:0;
+    padding:0;
+    height:100px;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:2;
+
+}
+.Three_line{
+    width:50px;
+    height:50px;
+    margin-left:42px;
+    margin-right:38px;
+}
+.Kyu_icon{
+    width:70px;
+    height:70px;
+    border-radius:15px;
+    margin-right:38px;
+}
+.Input_tags{
+    width:230px;
+    height:39px;
+    border-radius:5px;
+    border:none;
+    margin-right:3px;
+    background-color:rgba(249, 243, 243, 0.911)
+}
+.Input_tags:hover{
+    cursor:pointer;
+    background-color:rgba(1, 19, 8, 0.9);
+    color:hsl(0, 0%, 100%);
+    font-size:14px;
+}
+.Search_name{
+    margin-right:78px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+    background-color:rgba(0, 0, 0, 0.338);
+    padding:10px;
+    border-radius:9px;
+}
+.icons{
+ width:30px;
+    height:30px;
+    margin-right:38px;
+}
+.kyu_title{
+     margin-left:172px;
+    margin-right:38px;
+    font-size:39px
+    
+}
+.contrast_Div{
+        display:flex;
+            align-items:center;
+             height:50px;
+             background-color:rgba(3, 20, 81, 0.47);
+             border-radius:20px;
+             color:white;
+             padding-left:19px;
+}
+.lightMode{
+                     background-color:rgba(3, 20, 81, 0.47);
+
+}
+body{
+ margin:0;
+    padding:0;
+}
+.Footer{
+        display:flex;
+        margin-left:0;
+        padding:0;
+        width:100%;
+        background-color:rgba(5, 134, 20, 0.861);
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        height:100%;
+        position:relative;
+        margin-top:12px;
+    }
+.Navigations{
+    display:inline-block;
+    margin-left:189px;
+    margin-right:200px;
+    margin-top:4px;
+    margin-bottom:12px;
+}
+.HyperLinks{
+    display:inline-block;
+     margin-right:200px;
+     margin-top:4px;
+}
+.SocialMedia{
+    display:inline-block;
+     margin-right:200px;
+     margin-top:19px;
+}
+.Copyrights{
+    display:inline-block;
+     margin-right:100px;
+}
+.Facebook{
+    display:flex;
+    width:32px;
+    height:32px;
+       margin-bottom:9px;
+}
+.Whatsapp{
+     display:flex;
+     width:32px;
+    height:32px;
+     margin-bottom:9px;
+}
+.Gmail{
+     display:flex;
+     margin-bottom:12px;
+     width:25px;
+    height:25px;
+}
+.Twitter{
+ display:flex;
+ width:32px;
+ height:32px;
+}
+.Footer_p{
+    height:32px;
+    margin-top:0px;
+    margin-left:9px;
+}
+p{
+    font-size:18px;
+    color:rgba(13, 1, 1, 0.838);
+
+}
+.NavigationBar{
+    background-color:rgb(10, 9, 9);
+    color:rgba(255, 255, 255, 0.632);
+    position:fixed;
+    top:100px;
+    z-index:2;
+    border-radius:2px;
+    display:flex;
+    width:100%;
+    height:37px;
+
+}
+.Home{
+ display:flex;
+    margin-left:128px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:rgba(0, 128, 0, 0.502);
+    margin-top:3px;
+    width:125px;
+    height:32px;
+    border-radius:8px;
+}
+.Profile{
+    display:flex;
+    margin-left:38px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     margin-left:108px;
+     margin-top:3px;
+    width:125px;
+    height:32px;
+        background-color:rgba(0, 128, 0, 0.502);
+
+    border-radius:8px;
+}
+.Welfare{
+     display:flex;
+     margin-left:38px;
+     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      margin-left:128px;
+      margin-left:108px;
+     margin-top:3px;
+    width:125px;
+    height:32px;
+        background-color:rgba(0, 128, 0, 0.502);
+
+    border-radius:8px;
+     
+}
+.Invest{
+     display:flex;
+     margin-left:38px;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left:128px;
+  margin-left:108px;
+     margin-top:3px;
+    width:125px;
+    height:32px;
+        background-color:rgba(0, 128, 0, 0.502);
+
+    border-radius:8px;
+}
+.Settings{
+     display:flex;
+     margin-left:38px;
+     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      margin-left:128px;
+      margin-left:108px;
+     margin-top:3px;
+    width:125px;
+    height:32px;
+        background-color:rgba(0, 128, 0, 0.502);
+
+    border-radius:8px;
+}
+.nav_p{
+    color:white;
+    font-family:'Times New Roman', Times, serif;
+    margin-top:5px;
+
+}
+.MyBody{
+    margin-top:101px;
+    width:100%;
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url('piqsels.com-id-oedku.jpg');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align:center;
+    margin:0;
+    padding:0;
+    position:relative;
+    top:106px;
+    z-index:0;
+    transition: 3000ms linear;
+}
+.MyBody:hover{
+   scale: 1.1;
+    transition:3000ms linear;
+}
+
+.Tab_One{ 
+    height:500px
+}
+.Tab_one:hover{
+    scale:1.1;
+    transition: 3000ms linear;
+}
+.p_Mybody{
+    color:white;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size:21px;
+        margin-bottom:67px;
+
+}
+.Welcome_Mybody{
+    color:rgb(235, 228, 228);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:46px;
+    font-weight:Bold;
+     margin-bottom:67px;
+
+}
+.Joinbtn{
+    width:99px;
+    height:47px;
+    margin-right:745px;
+    color:white;
+     margin-bottom:67px;
+     background-color:blue;
+     border:none;
+      font-size:19px;
+    font-family:"SourceSansPro-SemiBold", sans-serif;
+      font-weight:800;
+      border-radius:10px;
+}
+.Tab2{
+    display:flex;
+    border:none;
+    margin-top:40px;
+    background-color:rgba(173, 163, 163, 0.685);
+    padding-top:65px;
+    padding-left:95px;
+    transition: 3000ms linear;
+}
+.Tab2:hover{
+    scale: 0.2;
+  transition:10000ms linear;
+}
+.Tab2_Content{
+    display:inline-block;
+   
+}
+.Tab2_img{
+    margin-left:250px;
+    width:480px;
+    height:350px;
+    border-radius:20px;
+}
+.Tab3_Content{
+    display:inline-block;
+}
+.p_Tab3{
+    color :Black;
+     font-size:19px;
+    font-family:"SourceSansPro-SemiBold", sans-serif;
+}
+.Tab3{
+ display:flex;
+    border:none;
+    margin-top:40px;
+    background-color:rgba(173, 163, 163, 0.685);
+    padding-top:65px;
+    padding-left:95px;
+     transition: 3000ms linear;
+}
+.Tab3:hover{
+       scale: 0.9;
+  transition:1000ms linear;
+}
+.FamousQuote{
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url('Quotefa.jpg');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color:red;
+    width:408px;
+    height:390px;
+    margin-left:30px;
+    border-radius:12px;
+}
+.Tab4{
+    display:flex;
+    margin-top:13px;
+   
+}
+.shortCodes{
+     width:408px;
+    height:390px;
+    background-color:rgba(173, 163, 163, 0.685);
+    margin-left:30px;
+    border-radius:12px;
+}
+.shortCodes_img{
+    width:308px;
+    height:270px; 
+}
+.pk{
+     font-size:26px;
+     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+ }
+.CoreValues{
+    color:rgb(32, 30, 30);
+    font-size:19px;
+    border:solid;
+    margin-left:30px;
+     width:308px;
+    height:390px;
+    text-align: center;
+     background-color:rgba(173, 163, 163, 0.685);
+     border-radius:12px;
+}
+.myLinks{
+  text-decoration:none;
+  width:125px;
+  justify-content:center;
+  display:flex;
+
+}
+.profileBody{
+ position:relative;
+  margin-top:138px;
+}
+.ProfileDashboard{
+  border:solid;
+  border:solid;
+  height:120px;
+  display:flex;
+  justify-content:space-between;
+  background-color:black;
+}
+.profilepicture{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  margin-left:15px;
+}
+.Inputfile{
+    border:solid;
+    display:none;
+}
+.User_p{
+    color:white;
+}
+.Login{
+      border-right: 2px solid white;
+}
+label{
+    font-size:25px;
+    color:white;
+    font-weight:bold;
+    display:flex;
+}
+.MoneyDashboard{
+    background-color:rgb(16, 13, 13);
+}
+.DataVisualization{
+    width:600px;
+    height:500px;
+    
+    } 
+    .transcationSquare{
+        width:50%;
+        background-color:rgb(16, 13, 13);
+    }
+    .money_top{
+        display:flex;
+        padding-top:5px;
+    }
+    .User_k{
+        background-color:green;
+        color:white;
+        font-size:22px;
+        width:99px;
+        height:33px;
+        border-radius:8px;
+        text-align:center;
+        padding-top:5px;
+        cursor:pointer
+    }
+    .recentTranscations{
+    background-color:black;
+    color:white;
+     width:600px;
+    height:500px;
+    
+    }
+    .InvestmentBody{
+        position : relative;;
+        margin-top:220px;
+        margin-bottom:130px;
+        border-radius:9px;
+        width:450px;
+        margin-left:365px;
+        height:400px;
+        
+          text-align:center;
+  box-shadow: 
+    -7px -7px 1px rgba(4, 183, 52, 0.171),
+     7px  7px 15px rgba(11, 29, 8, 0.15),
+     -7px -7px 15px rgba(20, 161, 1, 0.8),
+     7px  7px 15px rgba(7, 191, 14, 0.15);
+
+    }
+    .PaymentMethod{
+        color:black;
+        margin-left:125px;
+        font-family:Cambria;
+        margin-top:25px;
+        margin-bottom:25px;
+    }
+    .Money_input{
+        width:279px;
+        height:35px;
+        border-radius:12px;
+        border-right:2px,2px,2px,2px solid;
+    }
+    select{
+        width:234px;
+        height:34px;
+        color:rgb(20, 161, 1);
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size:17px;
+         border-radius:7px;
+         
+    }
+    .confirm_btn{
+        margin-top:45px;
+        width:123px;
+        height:36px;
+        font-size:17px;
+        font-family:cambria;
+        color:green;
+        font-weight:bold;
+        border-radius:10px;
+
+    }
+h4{
+        color:#4000ffe4;
+        padding-top:35px;
+        font-family:cambria;
+        font-size:17px;
+    }
+    .Welfare_p{
+         margin-top:45px;
+        width:123px;
+        height:36px;
+        font-size:17px;
+        font-family:cambria;
+        color:green;
+        font-weight:bold;
+        border-radius:10px;
+    }
+    .myL{
+        color:red
+    }
